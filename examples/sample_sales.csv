@@ -1,0 +1,13 @@
+Document Type,Invoice No,Invoice Date,GSTIN,Customer Name,Place of Supply,Invoice Type,Export Type,Invoice Value,HSN,Description,UQC,Quantity,Taxable Value,Rate,IGST,CGST,SGST,Cess,Port Code,Shipping Bill No,Shipping Bill Date,Status
+Invoice,INV-001,05-04-2025,29AAPFU0939F1ZR,Karnataka Traders,29-Karnataka,Regular,,12850,8471,Laptop,NOS,2,10000,18,1800,,,,,,,
+Invoice,INV-001,05-04-2025,29AAPFU0939F1ZR,Karnataka Traders,29-Karnataka,Regular,,12850,6109,T-shirt,PCS,10,1000,5,50,,,,,,,
+Invoice,INV-002,06-04-2025,27AABCS1234C1ZX,Local Pvt Ltd,27,Regular,,5900,998314,IT consulting,,,5000,18,,450,450,,,,,
+Invoice,INV-003,07-04-2025,,Walk-in (big),Karnataka,,,177000,8471,Server,NOS,1,150000,18,27000,,,,,,,
+Invoice,INV-004,08-04-2025,,Walk-in,29,,,2360,8471,Mouse,NOS,4,2000,18,,,,,,,,
+Invoice,INV-005,08-04-2025,,Walk-in,27,,,3150,6109,T-shirt,PCS,6,3000,5,,75,75,,,,,
+Invoice,EXP-001,10-04-2025,,US Buyer Inc,96,,WOPAY,50000,8471,Laptop export,NOS,5,50000,18,0,,,,INNSA1,1234567,12-04-2025,
+Credit Note,CN-001,15-04-2025,29AAPFU0939F1ZR,Karnataka Traders,29,Regular,,1180,8471,Laptop return,NOS,1,1000,18,180,,,,,,,
+Credit Note,CN-002,16-04-2025,,Walk-in (big),29,,,141600,8471,Server return,NOS,1,120000,18,21600,,,,,,,
+Credit Note,CN-003,17-04-2025,,Walk-in,27,,,525,6109,T-shirt return,PCS,1,500,5,,12.5,12.5,,,,,
+Invoice,INV-006,18-04-2025,,Walk-in,27,,,0,6109,Cancelled bill,PCS,1,0,5,,,,,,,,Cancelled
+Invoice,INV-007,20-04-2025,27AABCS1234C1ZX,SEZ Unit,27,SEZ without payment,,40000,8471,Laptop to SEZ,NOS,1,40000,18,0,,,,,,,

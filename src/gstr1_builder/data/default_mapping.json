@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "description": "Default column mapping. Each field lists header names to look for (case/space-insensitive). Copy this file, edit it, and pass it with --mapping to match your sales register.",
+    "last_verified": "2026-11-27"
+  },
+  "columns": {
+    "doc_type": ["Document Type", "Doc Type", "Voucher Type", "Type"],
+    "invoice_no": ["Invoice No", "Invoice Number", "Bill No", "Voucher No", "Document No", "Note No"],
+    "invoice_date": ["Invoice Date", "Date", "Bill Date", "Document Date", "Note Date"],
+    "recipient_gstin": ["GSTIN", "Customer GSTIN", "Recipient GSTIN", "GSTIN/UIN", "Party GSTIN"],
+    "recipient_name": ["Customer Name", "Party Name", "Recipient Name", "Name"],
+    "place_of_supply": ["Place of Supply", "POS", "State", "State Code"],
+    "reverse_charge": ["Reverse Charge", "RCM"],
+    "invoice_type": ["Invoice Type", "Supply Type"],
+    "invoice_value": ["Invoice Value", "Total", "Bill Amount", "Gross Total"],
+    "hsn": ["HSN", "HSN Code", "HSN/SAC", "SAC"],
+    "description": ["Description", "Item", "Item Name", "Product"],
+    "uqc": ["UQC", "Unit", "UOM"],
+    "quantity": ["Quantity", "Qty"],
+    "taxable_value": ["Taxable Value", "Taxable Amount", "Assessable Value", "Net Amount"],
+    "rate": ["Rate", "GST Rate", "Tax Rate", "GST %"],
+    "igst": ["IGST", "IGST Amount", "Integrated Tax"],
+    "cgst": ["CGST", "CGST Amount", "Central Tax"],
+    "sgst": ["SGST", "SGST Amount", "SGST/UTGST", "UTGST", "State Tax"],
+    "cess": ["Cess", "Cess Amount"],
+    "export_type": ["Export Type"],
+    "port_code": ["Port Code", "Port"],
+    "shipping_bill_no": ["Shipping Bill No", "Shipping Bill Number", "SB No"],
+    "shipping_bill_date": ["Shipping Bill Date", "SB Date"],
+    "status": ["Status", "Cancelled"]
+  }
+}

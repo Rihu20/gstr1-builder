@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "description": "Rules used to build and validate GSTR-1 JSON.",
+    "last_verified": "2026-11-27",
+    "sources": {
+      "json_format": "GSTN GSTR-1 Offline Utility JSON (download from gst.gov.in > Downloads > Offline Tools > Returns Offline Tool)",
+      "b2cl_threshold": "Rule 59(4)/Table 5 GSTR-1 - inter-state B2C invoices above Rs 2.5 lakh; reduced to Rs 1 lakh by Notification 12/2024-Central Tax dated 10-Jul-2024 (effective 01-Aug-2024)",
+      "invoice_number": "Rule 46(b) CGST Rules - max 16 characters, alphabets, numerals, '-' and '/'",
+      "hsn_digits": "Notification 78/2020-Central Tax: 4 digits (AATO up to Rs 5 crore), 6 digits (above Rs 5 crore); GSTN advisory on Phase-III HSN validation in Table 12 (from Jan/May 2025)",
+      "hsn_table_split": "GSTN advisory: Table 12 split into B2B and B2C tabs from the May-2025 tax period"
+    }
+  },
+  "schema_version": "GST3.2",
+  "date_format": "%d-%m-%Y",
+  "b2cl_threshold": [
+    {"effective_from": "2017-07-01", "amount": 250000},
+    {"effective_from": "2024-08-01", "amount": 100000}
+  ],
+  "hsn_table_split_from_period": "052025",
+  "hsn_min_digits": {"aato_up_to_5cr": 4, "aato_above_5cr": 6},
+  "invoice_number": {"max_length": 16, "pattern": "^[A-Za-z0-9/-]+$"},
+  "allowed_rates": [0, 0.1, 0.25, 1, 1.5, 3, 5, 6, 7.5, 12, 18, 28, 40],
+  "tax_tolerance": 1.0,
+  "invoice_value_tolerance": 1.0,
+  "foreign_pos": "96",
+  "inv_types": {
+    "R": ["r", "regular", "regular b2b", "b2b", ""],
+    "SEWP": ["sewp", "sez with payment", "sez supplies with payment", "sez wp"],
+    "SEWOP": ["sewop", "sez without payment", "sez supplies without payment", "sez wop"],
+    "DE": ["de", "deemed export", "deemed exports"]
+  },
+  "doc_types": {
+    "INV": ["inv", "invoice", "tax invoice", "sales", ""],
+    "C": ["c", "crn", "cn", "credit note", "credit"],
+    "D": ["d", "dbn", "dn", "debit note", "debit"]
+  },
+  "export_types": {
+    "WPAY": ["wpay", "with payment", "export with payment", "exp wp", "expwp"],
+    "WOPAY": ["wopay", "without payment", "export without payment", "lut", "exp wop", "expwop"]
+  },
+  "doc_summary_codes": {"INV": 1, "D": 4, "C": 5},
+  "uqc": ["BAG", "BAL", "BDL", "BKL", "BOU", "BOX", "BTL", "BUN", "CAN", "CBM", "CCM", "CMS", "CTN", "DOZ", "DRM", "GGK", "GMS", "GRS", "GYD", "KGS", "KLR", "KME", "LTR", "MLT", "MTR", "MTS", "NOS", "OTH", "PAC", "PCS", "PRS", "QTL", "ROL", "SET", "SQF", "SQM", "SQY", "TBS", "TGM", "THD", "TON", "TUB", "UGS", "UNT", "YDS", "NA"]
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gstr1-builder"
+version = "0.1.0"
+description = "Turn a sales register (Excel/CSV) into GST portal GSTR-1 JSON: B2B, B2CL, B2CS, CDNR, CDNUR, EXP, HSN and document summary, with an error report."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Himanshu Dhyani" }]
+keywords = ["gst", "gstr-1", "gstr1", "india", "gst return", "json", "sales register"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = ["openpyxl>=3.0"]
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=5.4"]
+dev = ["pytest>=7", "PyYAML>=5.4"]
+
+[project.scripts]
+gstr1-builder = "gstr1_builder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rihu20/gstr1-builder"
+Issues = "https://github.com/Rihu20/gstr1-builder/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gstr1_builder = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
